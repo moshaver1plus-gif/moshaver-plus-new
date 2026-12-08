@@ -26,6 +26,7 @@ jobs:
         run: |
           npm install
           npx cap add android
+          sudo apt-get install -y imagemagick
           mkdir -p assets
           convert "icons/icon-1024.png" -resize 1024x1024 assets/icon-only.png
           npx @capacitor/assets generate --android --iconBackgroundColor '#1F2A44' --iconBackgroundColorDark '#1F2A44'
